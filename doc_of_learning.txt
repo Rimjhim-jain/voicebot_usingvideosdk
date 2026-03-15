@@ -1,0 +1,27 @@
+Followed this documentation: https://docs.videosdk.live/telephony/ai-telephony-agent-quick-start
+
+VideoSDK Account: https://app.videosdk.live/api-keys?page=1&perPage=20
+Google api : https://aistudio.google.com/api-keys?project=gen-lang-client-0008470359
+Twilio: https://console.twilio.com/unified-mfa?context=signup
+
+
+
+#How to run:
+cd VoiceApp
+py -m venv .venv
+.venv\Scripts\activate
+pip install -r requirements.txt
+python main.py
+
+
+
+#few modifications:
+In Set Up Your Environment and Install Dependencies:
+# Create the virtual environment
+py -m venv .venv
+
+# Activate it
+.venv\Scripts\activate
+
+# Install the required packages
+pip install -r requirements.txt
